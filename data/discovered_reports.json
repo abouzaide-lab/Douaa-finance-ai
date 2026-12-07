@@ -1,7 +1,7 @@
 {
   "source": "https://cosob.dz/emetteurs/informations-financieres/",
-  "checked_at": "2026-11-30T20:57:56.495303+00:00",
-  "reports_found": 51,
+  "checked_at": "2026-12-07T21:33:14.624394+00:00",
+  "reports_found": 53,
   "reports": [
     {
       "title": "SAIDAL Spa",
@@ -9,7 +9,7 @@
       "company": "SAIDAL",
       "year": 2026,
       "category": "company_financial_page",
-      "discovered_at": "2026-11-30T20:56:53.965650+00:00",
+      "discovered_at": "2026-12-07T21:31:56.966318+00:00",
       "source": "COSOB",
       "verification_status": "needs_review"
     },
@@ -19,7 +19,7 @@
       "company": "BDL",
       "year": 2026,
       "category": "company_financial_page",
-      "discovered_at": "2026-11-30T20:56:53.965709+00:00",
+      "discovered_at": "2026-12-07T21:31:56.966383+00:00",
       "source": "COSOB",
       "verification_status": "needs_review"
     },
@@ -29,7 +29,7 @@
       "company": "Moustachir",
       "year": 2026,
       "category": "company_financial_page",
-      "discovered_at": "2026-11-30T20:56:53.965744+00:00",
+      "discovered_at": "2026-12-07T21:31:56.966426+00:00",
       "source": "COSOB",
       "verification_status": "needs_review"
     },
@@ -39,7 +39,7 @@
       "company": "EGH El Aurassi",
       "year": 2026,
       "category": "company_financial_page",
-      "discovered_at": "2026-11-30T20:56:53.965776+00:00",
+      "discovered_at": "2026-12-07T21:31:56.966465+00:00",
       "source": "COSOB",
       "verification_status": "needs_review"
     },
@@ -49,7 +49,7 @@
       "company": "AOM Invest",
       "year": 2026,
       "category": "company_financial_page",
-      "discovered_at": "2026-11-30T20:56:53.965826+00:00",
+      "discovered_at": "2026-12-07T21:31:56.966508+00:00",
       "source": "COSOB",
       "verification_status": "needs_review"
     },
@@ -59,7 +59,7 @@
       "company": "BIOPHARM",
       "year": 2026,
       "category": "company_financial_page",
-      "discovered_at": "2026-11-30T20:56:53.965930+00:00",
+      "discovered_at": "2026-12-07T21:31:56.966597+00:00",
       "source": "COSOB",
       "verification_status": "needs_review"
     },
@@ -69,7 +69,7 @@
       "company": "CPA",
       "year": 2026,
       "category": "company_financial_page",
-      "discovered_at": "2026-11-30T20:56:53.965960+00:00",
+      "discovered_at": "2026-12-07T21:31:56.966636+00:00",
       "source": "COSOB",
       "verification_status": "needs_review"
     },
@@ -79,7 +79,7 @@
       "company": "Alliance Assurances",
       "year": 2026,
       "category": "company_financial_page",
-      "discovered_at": "2026-11-30T20:56:53.965991+00:00",
+      "discovered_at": "2026-12-07T21:31:56.966678+00:00",
       "source": "COSOB",
       "verification_status": "needs_review"
     },
@@ -89,7 +89,7 @@
       "company": "AOM Invest",
       "year": 2025,
       "category": "company_financial_page",
-      "discovered_at": "2026-11-30T20:56:53.966020+00:00",
+      "discovered_at": "2026-12-07T21:31:56.966736+00:00",
       "source": "COSOB",
       "verification_status": "needs_review"
     },
@@ -99,7 +99,7 @@
       "company": "EGH El Aurassi",
       "year": 2025,
       "category": "company_financial_page",
-      "discovered_at": "2026-11-30T20:56:53.966049+00:00",
+      "discovered_at": "2026-12-07T21:31:56.966786+00:00",
       "source": "COSOB",
       "verification_status": "needs_review"
     },
@@ -109,7 +109,7 @@
       "company": "SAIDAL",
       "year": 2025,
       "category": "company_financial_page",
-      "discovered_at": "2026-11-30T20:56:53.966077+00:00",
+      "discovered_at": "2026-12-07T21:31:56.966825+00:00",
       "source": "COSOB",
       "verification_status": "needs_review"
     },
@@ -119,7 +119,7 @@
       "company": "BIOPHARM",
       "year": 2025,
       "category": "company_financial_page",
-      "discovered_at": "2026-11-30T20:56:53.966104+00:00",
+      "discovered_at": "2026-12-07T21:31:56.966861+00:00",
       "source": "COSOB",
       "verification_status": "needs_review"
     },
@@ -129,7 +129,7 @@
       "company": "Alliance Assurances",
       "year": 2025,
       "category": "company_financial_page",
-      "discovered_at": "2026-11-30T20:56:53.966159+00:00",
+      "discovered_at": "2026-12-07T21:31:56.966908+00:00",
       "source": "COSOB",
       "verification_status": "needs_review"
     },
@@ -139,7 +139,7 @@
       "company": "CPA",
       "year": 2025,
       "category": "company_financial_page",
-      "discovered_at": "2026-11-30T20:56:53.966206+00:00",
+      "discovered_at": "2026-12-07T21:31:56.966944+00:00",
       "source": "COSOB",
       "verification_status": "needs_review"
     },
@@ -149,7 +149,7 @@
       "company": "BDL",
       "year": 2026,
       "category": "company_financial_page",
-      "discovered_at": "2026-11-30T20:56:53.966234+00:00",
+      "discovered_at": "2026-12-07T21:31:56.966979+00:00",
       "source": "COSOB",
       "verification_status": "needs_review"
     },
@@ -159,7 +159,7 @@
       "company": "Moustachir",
       "year": 2025,
       "category": "company_financial_page",
-      "discovered_at": "2026-11-30T20:56:53.966292+00:00",
+      "discovered_at": "2026-12-07T21:31:56.967054+00:00",
       "source": "COSOB",
       "verification_status": "needs_review"
     },
@@ -169,7 +169,7 @@
       "company": "EGH El Aurassi",
       "year": 2022,
       "category": "financial_document",
-      "discovered_at": "2026-11-30T20:56:53.966777+00:00",
+      "discovered_at": "2026-12-07T21:31:56.967660+00:00",
       "source": "COSOB",
       "verification_status": "needs_review"
     },
@@ -179,7 +179,7 @@
       "company": "NCA Rouiba",
       "year": 2017,
       "category": "financial_document",
-      "discovered_at": "2026-11-30T20:56:53.967478+00:00",
+      "discovered_at": "2026-12-07T21:31:56.968529+00:00",
       "source": "COSOB",
       "verification_status": "needs_review"
     },
@@ -189,7 +189,7 @@
       "company": "BIOPHARM",
       "year": 2017,
       "category": "financial_document",
-      "discovered_at": "2026-11-30T20:56:53.967509+00:00",
+      "discovered_at": "2026-12-07T21:31:56.968571+00:00",
       "source": "COSOB",
       "verification_status": "needs_review"
     },
@@ -199,7 +199,7 @@
       "company": "Alliance Assurances",
       "year": 2017,
       "category": "financial_document",
-      "discovered_at": "2026-11-30T20:56:53.967539+00:00",
+      "discovered_at": "2026-12-07T21:31:56.968611+00:00",
       "source": "COSOB",
       "verification_status": "needs_review"
     },
@@ -209,7 +209,7 @@
       "company": "SAIDAL",
       "year": 2017,
       "category": "financial_document",
-      "discovered_at": "2026-11-30T20:56:53.967568+00:00",
+      "discovered_at": "2026-12-07T21:31:56.968649+00:00",
       "source": "COSOB",
       "verification_status": "needs_review"
     },
@@ -219,7 +219,7 @@
       "company": "EGH El Aurassi",
       "year": 2017,
       "category": "financial_document",
-      "discovered_at": "2026-11-30T20:56:53.967596+00:00",
+      "discovered_at": "2026-12-07T21:31:56.968687+00:00",
       "source": "COSOB",
       "verification_status": "needs_review"
     },
@@ -229,77 +229,27 @@
       "company": "Alliance Assurances",
       "year": 2016,
       "category": "financial_document",
-      "discovered_at": "2026-11-30T20:56:53.967679+00:00",
+      "discovered_at": "2026-12-07T21:31:56.968824+00:00",
       "source": "COSOB",
       "verification_status": "needs_review"
     },
     {
-      "title": "Rapport annuel de l'exercice 2025 - V Française",
-      "url": "https://cosob.dz/wp-content/uploads/2026/06/BDL-Rapport-annuel-de-lexercice-2025-1.pdf",
-      "company": "BDL",
-      "year": 2026,
-      "category": "financial_document",
-      "discovered_at": "2026-11-30T20:57:00.179867+00:00",
-      "source": "COSOB",
-      "verification_status": "needs_review"
-    },
-    {
-      "title": "Etats financiers arrêtés au 31/12/2025",
-      "url": "https://cosob.dz/wp-content/uploads/2026/06/BDL-Etats-financiers-arrete-au-31-12-2025-1.pdf",
-      "company": "BDL",
-      "year": 2025,
-      "category": "financial_document",
-      "discovered_at": "2026-11-30T20:57:00.179922+00:00",
-      "source": "COSOB",
-      "verification_status": "needs_review"
-    },
-    {
-      "title": "États financiers semestriels individuels au 30/06/2026",
-      "url": "https://cosob.dz/wp-content/uploads/2026/09/ALL-Etats-financiers-semestriels-individuels-au-30-juin-2026.pdf",
+      "title": "États financiers individuels arrêtés au 30/06/2026 – V française",
+      "url": "https://cosob.dz/wp-content/uploads/2026/12/SAI-Etats-financiers-individuels-arretes-au-30-juin-2026.pdf",
       "company": null,
       "year": 2026,
       "category": "financial_document",
-      "discovered_at": "2026-11-30T20:57:03.956011+00:00",
+      "discovered_at": "2026-12-07T21:31:59.046076+00:00",
       "source": "COSOB",
       "verification_status": "needs_review"
     },
     {
-      "title": "États financiers semestriels consolidés au 30/06/2026",
-      "url": "https://cosob.dz/wp-content/uploads/2026/09/ALL-Etats-financiers-consolides-au-30-juin-2026.pdf",
+      "title": "États financiers consolidés arrêtés au 30/06/2026 – V française",
+      "url": "https://cosob.dz/wp-content/uploads/2026/12/SAI-Etats-financiers-consolides-arretes-au-30-juin-2026.pdf",
       "company": null,
       "year": 2026,
       "category": "financial_document",
-      "discovered_at": "2026-11-30T20:57:03.956068+00:00",
-      "source": "COSOB",
-      "verification_status": "needs_review"
-    },
-    {
-      "title": "États financiers semestriels arrêtés au 30 juin 2026 - V française",
-      "url": "https://cosob.dz/wp-content/uploads/2026/11/AUR-Etats-financiers-S1-2026.pdf",
-      "company": null,
-      "year": 2026,
-      "category": "financial_document",
-      "discovered_at": "2026-11-30T20:57:08.241202+00:00",
-      "source": "COSOB",
-      "verification_status": "needs_review"
-    },
-    {
-      "title": "Les états financiers semestriels - V Arabe",
-      "url": "https://cosob.dz/wp-content/uploads/2026/10/القوائم-المالية-السداسية.pdf",
-      "company": null,
-      "year": 2026,
-      "category": "financial_document",
-      "discovered_at": "2026-11-30T20:57:17.405977+00:00",
-      "source": "COSOB",
-      "verification_status": "needs_review"
-    },
-    {
-      "title": "Les états financiers semestriels V Française",
-      "url": "https://cosob.dz/wp-content/uploads/2026/10/Etats-financiers-S1-2026-FR.pdf",
-      "company": null,
-      "year": 2026,
-      "category": "financial_document",
-      "discovered_at": "2026-11-30T20:57:17.406030+00:00",
+      "discovered_at": "2026-12-07T21:31:59.046140+00:00",
       "source": "COSOB",
       "verification_status": "needs_review"
     },
@@ -309,147 +259,7 @@
       "company": null,
       "year": 2026,
       "category": "financial_document",
-      "discovered_at": "2026-11-30T20:57:20.514090+00:00",
-      "source": "COSOB",
-      "verification_status": "needs_review"
-    },
-    {
-      "title": "Communiqué relatif aux états financiers semestriels",
-      "url": "https://cosob.dz/wp-content/uploads/2026/09/Communique-des-etats-financiers.pdf",
-      "company": null,
-      "year": 2026,
-      "category": "financial_document",
-      "discovered_at": "2026-11-30T20:57:22.387205+00:00",
-      "source": "COSOB",
-      "verification_status": "needs_review"
-    },
-    {
-      "title": "Rapport annuel de l'exercice 2025 - V Française",
-      "url": "https://cosob.dz/wp-content/uploads/2026/06/AUR-Rapport-annuel-ex2025.pdf",
-      "company": null,
-      "year": 2025,
-      "category": "financial_document",
-      "discovered_at": "2026-11-30T20:57:31.444290+00:00",
-      "source": "COSOB",
-      "verification_status": "needs_review"
-    },
-    {
-      "title": "Etats financiers arrêtés au 31/12/2025",
-      "url": "https://cosob.dz/wp-content/uploads/2026/06/AUR-Etats-financiers-au-31-12-2025.pdf",
-      "company": null,
-      "year": 2025,
-      "category": "financial_document",
-      "discovered_at": "2026-11-30T20:57:31.444345+00:00",
-      "source": "COSOB",
-      "verification_status": "needs_review"
-    },
-    {
-      "title": "Rapport annuel, y compris les états financiers et le rapport CAC - V Française",
-      "url": "https://cosob.dz/wp-content/uploads/2026/06/BIO-Rapport-Annuel-ex-2025-VF.pdf",
-      "company": null,
-      "year": 2026,
-      "category": "financial_document",
-      "discovered_at": "2026-11-30T20:57:38.035618+00:00",
-      "source": "COSOB",
-      "verification_status": "needs_review"
-    },
-    {
-      "title": "Communiqué des états financiers arrêtés au 31/12/2025 V Arabe",
-      "url": "https://cosob.dz/wp-content/uploads/2026/05/CPA-Communique-des-etats-financiers-arretes-au-31-12-2025-VA.pdf",
-      "company": "CPA",
-      "year": 2026,
-      "category": "financial_document",
-      "discovered_at": "2026-11-30T20:57:40.203120+00:00",
-      "source": "COSOB",
-      "verification_status": "needs_review"
-    },
-    {
-      "title": "Communiqué des états financiers arrêtés au 31/12/2025 V Française",
-      "url": "https://cosob.dz/wp-content/uploads/2026/05/CPA-Communique-des-etats-financiers-arretes-au-31-12-2025-VF.pdf",
-      "company": "CPA",
-      "year": 2026,
-      "category": "financial_document",
-      "discovered_at": "2026-11-30T20:57:40.203174+00:00",
-      "source": "COSOB",
-      "verification_status": "needs_review"
-    },
-    {
-      "title": "Etats financiers arrêtés au 31/12/2025 V Française",
-      "url": "https://cosob.dz/wp-content/uploads/2026/05/CPA-Etats-financiers-arretes-au-31-12-2025-VF.pdf",
-      "company": "CPA",
-      "year": 2026,
-      "category": "financial_document",
-      "discovered_at": "2026-11-30T20:57:40.203211+00:00",
-      "source": "COSOB",
-      "verification_status": "needs_review"
-    },
-    {
-      "title": "Attestation des Commissaires aux comptes sur les états financiers V Arabe",
-      "url": "https://cosob.dz/wp-content/uploads/2026/05/CPA-Attestation-des-Commissaires-aux-comptes-sur-les-etats-financiers-VA.pdf",
-      "company": "CPA",
-      "year": 2026,
-      "category": "financial_document",
-      "discovered_at": "2026-11-30T20:57:40.203252+00:00",
-      "source": "COSOB",
-      "verification_status": "needs_review"
-    },
-    {
-      "title": "Attestation des Commissaires aux comptes sur les états financiers V Française",
-      "url": "https://cosob.dz/wp-content/uploads/2026/05/CPA-Attestation-des-Commissaires-aux-comptes-sur-les-etats-financiers-VF.pdf",
-      "company": "CPA",
-      "year": 2026,
-      "category": "financial_document",
-      "discovered_at": "2026-11-30T20:57:40.203292+00:00",
-      "source": "COSOB",
-      "verification_status": "needs_review"
-    },
-    {
-      "title": "Rapport annuel de l'exercice 2025 V Française",
-      "url": "https://cosob.dz/wp-content/uploads/2026/05/CPA-Rapport-annuel-de-lexercice-2025-VF.pdf",
-      "company": "CPA",
-      "year": 2026,
-      "category": "financial_document",
-      "discovered_at": "2026-11-30T20:57:40.203328+00:00",
-      "source": "COSOB",
-      "verification_status": "needs_review"
-    },
-    {
-      "title": "États financiers semestriels au 30/06/2026",
-      "url": "https://cosob.dz/wp-content/uploads/2026/09/MST-Etats-financiers-semestriels.pdf",
-      "company": null,
-      "year": 2026,
-      "category": "financial_document",
-      "discovered_at": "2026-11-30T20:57:42.511366+00:00",
-      "source": "COSOB",
-      "verification_status": "needs_review"
-    },
-    {
-      "title": "Rapport annuel de l'exercice 2025 - V Française",
-      "url": "https://cosob.dz/wp-content/uploads/2026/06/SA-Rapport-annuel-AGO-ex2025.pdf",
-      "company": null,
-      "year": 2025,
-      "category": "financial_document",
-      "discovered_at": "2026-11-30T20:57:47.864984+00:00",
-      "source": "COSOB",
-      "verification_status": "needs_review"
-    },
-    {
-      "title": "Etats financiers individuels arrêtés au 31/12/2025",
-      "url": "https://cosob.dz/wp-content/uploads/2026/06/SAI-Etats-financiers-individuels-ex2025.pdf",
-      "company": null,
-      "year": 2026,
-      "category": "financial_document",
-      "discovered_at": "2026-11-30T20:57:47.865042+00:00",
-      "source": "COSOB",
-      "verification_status": "needs_review"
-    },
-    {
-      "title": "Etats financiers consolidés arrêtés au 31/12/2025",
-      "url": "https://cosob.dz/wp-content/uploads/2026/06/SAI-Etats-financiers-consolides-ex2025.pdf",
-      "company": null,
-      "year": 2025,
-      "category": "financial_document",
-      "discovered_at": "2026-11-30T20:57:47.865113+00:00",
+      "discovered_at": "2026-12-07T21:32:05.949045+00:00",
       "source": "COSOB",
       "verification_status": "needs_review"
     },
@@ -459,7 +269,7 @@
       "company": null,
       "year": 2025,
       "category": "financial_document",
-      "discovered_at": "2026-11-30T20:57:52.880485+00:00",
+      "discovered_at": "2026-12-07T21:32:10.698862+00:00",
       "source": "COSOB",
       "verification_status": "needs_review"
     },
@@ -469,7 +279,7 @@
       "company": null,
       "year": 2026,
       "category": "financial_document",
-      "discovered_at": "2026-11-30T20:57:52.880605+00:00",
+      "discovered_at": "2026-12-07T21:32:10.698996+00:00",
       "source": "COSOB",
       "verification_status": "needs_review"
     },
@@ -479,7 +289,7 @@
       "company": null,
       "year": 2026,
       "category": "financial_document",
-      "discovered_at": "2026-11-30T20:57:52.880711+00:00",
+      "discovered_at": "2026-12-07T21:32:10.699125+00:00",
       "source": "COSOB",
       "verification_status": "needs_review"
     },
@@ -489,7 +299,137 @@
       "company": null,
       "year": 2026,
       "category": "financial_document",
-      "discovered_at": "2026-11-30T20:57:52.880751+00:00",
+      "discovered_at": "2026-12-07T21:32:10.699173+00:00",
+      "source": "COSOB",
+      "verification_status": "needs_review"
+    },
+    {
+      "title": "Rapport annuel de l'exercice 2025 - V Française",
+      "url": "https://cosob.dz/wp-content/uploads/2026/06/AUR-Rapport-annuel-ex2025.pdf",
+      "company": null,
+      "year": 2025,
+      "category": "financial_document",
+      "discovered_at": "2026-12-07T21:32:15.690692+00:00",
+      "source": "COSOB",
+      "verification_status": "needs_review"
+    },
+    {
+      "title": "Etats financiers arrêtés au 31/12/2025",
+      "url": "https://cosob.dz/wp-content/uploads/2026/06/AUR-Etats-financiers-au-31-12-2025.pdf",
+      "company": null,
+      "year": 2025,
+      "category": "financial_document",
+      "discovered_at": "2026-12-07T21:32:15.690774+00:00",
+      "source": "COSOB",
+      "verification_status": "needs_review"
+    },
+    {
+      "title": "Communiqué relatif aux états financiers semestriels",
+      "url": "https://cosob.dz/wp-content/uploads/2026/09/Communique-des-etats-financiers.pdf",
+      "company": null,
+      "year": 2026,
+      "category": "financial_document",
+      "discovered_at": "2026-12-07T21:32:19.922320+00:00",
+      "source": "COSOB",
+      "verification_status": "needs_review"
+    },
+    {
+      "title": "Rapport annuel de l'exercice 2025 - V Française",
+      "url": "https://cosob.dz/wp-content/uploads/2026/06/BDL-Rapport-annuel-de-lexercice-2025-1.pdf",
+      "company": "BDL",
+      "year": 2026,
+      "category": "financial_document",
+      "discovered_at": "2026-12-07T21:32:27.239736+00:00",
+      "source": "COSOB",
+      "verification_status": "needs_review"
+    },
+    {
+      "title": "Etats financiers arrêtés au 31/12/2025",
+      "url": "https://cosob.dz/wp-content/uploads/2026/06/BDL-Etats-financiers-arrete-au-31-12-2025-1.pdf",
+      "company": "BDL",
+      "year": 2025,
+      "category": "financial_document",
+      "discovered_at": "2026-12-07T21:32:27.239803+00:00",
+      "source": "COSOB",
+      "verification_status": "needs_review"
+    },
+    {
+      "title": "États financiers semestriels individuels au 30/06/2026",
+      "url": "https://cosob.dz/wp-content/uploads/2026/09/ALL-Etats-financiers-semestriels-individuels-au-30-juin-2026.pdf",
+      "company": null,
+      "year": 2026,
+      "category": "financial_document",
+      "discovered_at": "2026-12-07T21:32:31.101408+00:00",
+      "source": "COSOB",
+      "verification_status": "needs_review"
+    },
+    {
+      "title": "États financiers semestriels consolidés au 30/06/2026",
+      "url": "https://cosob.dz/wp-content/uploads/2026/09/ALL-Etats-financiers-consolides-au-30-juin-2026.pdf",
+      "company": null,
+      "year": 2026,
+      "category": "financial_document",
+      "discovered_at": "2026-12-07T21:32:31.101471+00:00",
+      "source": "COSOB",
+      "verification_status": "needs_review"
+    },
+    {
+      "title": "Communiqué des états financiers arrêtés au 31/12/2025 V Arabe",
+      "url": "https://cosob.dz/wp-content/uploads/2026/05/CPA-Communique-des-etats-financiers-arretes-au-31-12-2025-VA.pdf",
+      "company": "CPA",
+      "year": 2026,
+      "category": "financial_document",
+      "discovered_at": "2026-12-07T21:32:36.163091+00:00",
+      "source": "COSOB",
+      "verification_status": "needs_review"
+    },
+    {
+      "title": "Communiqué des états financiers arrêtés au 31/12/2025 V Française",
+      "url": "https://cosob.dz/wp-content/uploads/2026/05/CPA-Communique-des-etats-financiers-arretes-au-31-12-2025-VF.pdf",
+      "company": "CPA",
+      "year": 2026,
+      "category": "financial_document",
+      "discovered_at": "2026-12-07T21:32:36.163152+00:00",
+      "source": "COSOB",
+      "verification_status": "needs_review"
+    },
+    {
+      "title": "Etats financiers arrêtés au 31/12/2025 V Française",
+      "url": "https://cosob.dz/wp-content/uploads/2026/05/CPA-Etats-financiers-arretes-au-31-12-2025-VF.pdf",
+      "company": "CPA",
+      "year": 2026,
+      "category": "financial_document",
+      "discovered_at": "2026-12-07T21:32:36.163200+00:00",
+      "source": "COSOB",
+      "verification_status": "needs_review"
+    },
+    {
+      "title": "Attestation des Commissaires aux comptes sur les états financiers V Arabe",
+      "url": "https://cosob.dz/wp-content/uploads/2026/05/CPA-Attestation-des-Commissaires-aux-comptes-sur-les-etats-financiers-VA.pdf",
+      "company": "CPA",
+      "year": 2026,
+      "category": "financial_document",
+      "discovered_at": "2026-12-07T21:32:36.163251+00:00",
+      "source": "COSOB",
+      "verification_status": "needs_review"
+    },
+    {
+      "title": "Attestation des Commissaires aux comptes sur les états financiers V Française",
+      "url": "https://cosob.dz/wp-content/uploads/2026/05/CPA-Attestation-des-Commissaires-aux-comptes-sur-les-etats-financiers-VF.pdf",
+      "company": "CPA",
+      "year": 2026,
+      "category": "financial_document",
+      "discovered_at": "2026-12-07T21:32:36.163302+00:00",
+      "source": "COSOB",
+      "verification_status": "needs_review"
+    },
+    {
+      "title": "Rapport annuel de l'exercice 2025 V Française",
+      "url": "https://cosob.dz/wp-content/uploads/2026/05/CPA-Rapport-annuel-de-lexercice-2025-VF.pdf",
+      "company": "CPA",
+      "year": 2026,
+      "category": "financial_document",
+      "discovered_at": "2026-12-07T21:32:36.163347+00:00",
       "source": "COSOB",
       "verification_status": "needs_review"
     },
@@ -499,7 +439,7 @@
       "company": null,
       "year": 2026,
       "category": "financial_document",
-      "discovered_at": "2026-11-30T20:57:56.494855+00:00",
+      "discovered_at": "2026-12-07T21:32:40.219823+00:00",
       "source": "COSOB",
       "verification_status": "needs_review"
     },
@@ -509,7 +449,87 @@
       "company": null,
       "year": 2025,
       "category": "financial_document",
-      "discovered_at": "2026-11-30T20:57:56.494910+00:00",
+      "discovered_at": "2026-12-07T21:32:40.219884+00:00",
+      "source": "COSOB",
+      "verification_status": "needs_review"
+    },
+    {
+      "title": "États financiers semestriels arrêtés au 30 juin 2026 - V française",
+      "url": "https://cosob.dz/wp-content/uploads/2026/11/AUR-Etats-financiers-S1-2026.pdf",
+      "company": null,
+      "year": 2026,
+      "category": "financial_document",
+      "discovered_at": "2026-12-07T21:32:56.697216+00:00",
+      "source": "COSOB",
+      "verification_status": "needs_review"
+    },
+    {
+      "title": "États financiers semestriels au 30/06/2026",
+      "url": "https://cosob.dz/wp-content/uploads/2026/09/MST-Etats-financiers-semestriels.pdf",
+      "company": null,
+      "year": 2026,
+      "category": "financial_document",
+      "discovered_at": "2026-12-07T21:33:01.098931+00:00",
+      "source": "COSOB",
+      "verification_status": "needs_review"
+    },
+    {
+      "title": "Les états financiers semestriels - V Arabe",
+      "url": "https://cosob.dz/wp-content/uploads/2026/10/القوائم-المالية-السداسية.pdf",
+      "company": null,
+      "year": 2026,
+      "category": "financial_document",
+      "discovered_at": "2026-12-07T21:33:05.588206+00:00",
+      "source": "COSOB",
+      "verification_status": "needs_review"
+    },
+    {
+      "title": "Les états financiers semestriels V Française",
+      "url": "https://cosob.dz/wp-content/uploads/2026/10/Etats-financiers-S1-2026-FR.pdf",
+      "company": null,
+      "year": 2026,
+      "category": "financial_document",
+      "discovered_at": "2026-12-07T21:33:05.588270+00:00",
+      "source": "COSOB",
+      "verification_status": "needs_review"
+    },
+    {
+      "title": "Rapport annuel, y compris les états financiers et le rapport CAC - V Française",
+      "url": "https://cosob.dz/wp-content/uploads/2026/06/BIO-Rapport-Annuel-ex-2025-VF.pdf",
+      "company": null,
+      "year": 2026,
+      "category": "financial_document",
+      "discovered_at": "2026-12-07T21:33:10.344319+00:00",
+      "source": "COSOB",
+      "verification_status": "needs_review"
+    },
+    {
+      "title": "Rapport annuel de l'exercice 2025 - V Française",
+      "url": "https://cosob.dz/wp-content/uploads/2026/06/SA-Rapport-annuel-AGO-ex2025.pdf",
+      "company": null,
+      "year": 2025,
+      "category": "financial_document",
+      "discovered_at": "2026-12-07T21:33:14.623835+00:00",
+      "source": "COSOB",
+      "verification_status": "needs_review"
+    },
+    {
+      "title": "Etats financiers individuels arrêtés au 31/12/2025",
+      "url": "https://cosob.dz/wp-content/uploads/2026/06/SAI-Etats-financiers-individuels-ex2025.pdf",
+      "company": null,
+      "year": 2026,
+      "category": "financial_document",
+      "discovered_at": "2026-12-07T21:33:14.623900+00:00",
+      "source": "COSOB",
+      "verification_status": "needs_review"
+    },
+    {
+      "title": "Etats financiers consolidés arrêtés au 31/12/2025",
+      "url": "https://cosob.dz/wp-content/uploads/2026/06/SAI-Etats-financiers-consolides-ex2025.pdf",
+      "company": null,
+      "year": 2025,
+      "category": "financial_document",
+      "discovered_at": "2026-12-07T21:33:14.623988+00:00",
       "source": "COSOB",
       "verification_status": "needs_review"
     }
